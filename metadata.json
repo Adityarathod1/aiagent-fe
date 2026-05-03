@@ -1,0 +1,10 @@
+{
+  "name": "Complaint Sentinel",
+  "description": "Advanced AI-powered complaint management system for government departments with hierarchical management and real-time insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "AI-powered categorization",
+    "Department management",
+    "Complaint tracking"
+  ]
+}
